@@ -90,15 +90,12 @@ class NewHomeDetailFragment :
     @Inject lateinit var spaceStateHandler: SpaceStateHandler
     @Inject lateinit var buildMeta: BuildMeta
 
+    private val createDirectRoomViewModel: CreateDirectRoomViewModel by activityViewModel() // TCHAP for managing invite
     private val viewModel: HomeDetailViewModel by fragmentViewModel()
     private val newHomeDetailViewModel: NewHomeDetailViewModel by fragmentViewModel()
     private val unknownDeviceDetectorSharedViewModel: UnknownDeviceDetectorSharedViewModel by activityViewModel()
     private val serverBackupStatusViewModel: ServerBackupStatusViewModel by activityViewModel()
-<<<<<<< HEAD
-    private val createDirectRoomViewModel: CreateDirectRoomViewModel by activityViewModel() // TCHAP for managing invite
-=======
     private val migrationBannerViewModel: MigrationBannerViewModel by activityViewModel()
->>>>>>> v1.6.68
 
     private lateinit var sharedActionViewModel: HomeSharedActionViewModel
     private lateinit var sharedRoomListActionViewModel: RoomListSharedActionViewModel
