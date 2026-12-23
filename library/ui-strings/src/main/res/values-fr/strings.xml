@@ -1268,7 +1268,7 @@
         <item quantity="other">%d appareils actifs</item> <!-- Tchap: Custom string -->
     </plurals>
     <string name="crosssigning_verify_this_session">Vérifier cet appareil</string>
-    <string name="verify_this_session_content">À partir d’octobre 2026, les appareils non vérifiés ne pourront plus envoyer ni recevoir de messages</string>
+    <string name="verify_this_session_content">Bientôt, les appareils non vérifiés ne pourront plus envoyer ni recevoir de messages</string>
     <string name="verify_now">Vérifier maintenant</string>
     <string name="verification_open_other_to_verify">Utilisez un appareil existant pour vérifier celui-ci, ce qui lui permettra d’avoir accès aux messages chiffrés.</string> <!-- Tchap: Custom string -->
     <string name="verification_profile_verify">Vérifier</string>

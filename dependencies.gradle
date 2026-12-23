@@ -1,5 +1,9 @@
 ext.versions = [
+<<<<<<< HEAD
         'minSdk'            : 26,
+=======
+        'minSdk'            : 21,
+>>>>>>> v1.6.68
         'compileSdk'        : 36,
         'targetSdk'         : 36,
         'sourceCompat'      : JavaVersion.VERSION_21,
